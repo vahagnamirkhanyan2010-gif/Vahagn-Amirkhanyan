@@ -184,4 +184,6 @@ Print plate՝ եթե տպիչը միացված է ցանցին և ավելացվ
 
 [OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer). 
 
+[ԻմFreeCadֆայլը](<../images/Week05/Lego Brick.FCStd>)
+
 Մոդելավորման և փաստաթղթավորման ընթացքում օգտվել եմ Claude (Anthropic) AI օգնականի հրահանգներից և բացատրություններից։
